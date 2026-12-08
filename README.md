@@ -1,6 +1,6 @@
 # Customer Churn Predictor
 
-**Live demo:** (paste your streamlit.app link here)
+**Live demo:** (https://telcochurnprediction-rrm.streamlit.app/)
 
 ![App screenshot](app_screenshot.png)
 
