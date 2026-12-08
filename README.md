@@ -33,7 +33,7 @@ The model catches about 71% of the customers who leave, and about 54% of flagged
   The AUC difference is smaller than the fold-to-fold variation, so I chose Logistic Regression for being simpler and explainable.
 - **Threshold:** tested cutoffs using a cost model. The best-value region was flat (about 0.5 to 0.65), so I used 0.6. On the test set, 0.6 and the default 0.5 were within noise of each other ($15,150 vs $14,950).
 
-## What drives churn
+## What drives churn:
 Logistic Regression coefficients suggest:
 - **Lower churn:** two-year and one-year contracts, longer tenure, online security.
 - **Higher churn:** fiber optic internet, electronic check payments, streaming services.
@@ -46,7 +46,7 @@ These are associations, not proven causes.
 - Single dataset, no time dimension, so I can't tell how the model would hold up as customer behavior changes.
 - No fairness check was done on features like gender or senior citizen status.
 
-## Next steps
+## Next steps 
 Calibrate the probabilities, test on newer data, and add a fairness review.
 
 ## Run it yourself
